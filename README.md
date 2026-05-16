@@ -1,5 +1,7 @@
 # node-sass → Dart Sass (sass): the complete migration guide
 
+[![freshdeps: node-sass](https://freshdeps.vercel.app/badge/npm/node-sass.svg)](https://freshdeps.vercel.app/npm/node-sass?ref=badge)
+
 ![](https://freshdeps.goatcounter.com/count?p=/gh-nodesass-readme&t=node-sass-guide-readme)
 
 **TL;DR — the 90% fix.** node-sass is dead; `sass` (Dart Sass) is its drop-in replacement. In most projects you delete one package, install another, and the build keeps working.
